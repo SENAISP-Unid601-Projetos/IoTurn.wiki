@@ -1,5 +1,4 @@
 
-
 Esta página centraliza os links para tutoriais de hardware, guias de comunicação e a documentação interna da arquitetura do nosso projeto.
 
 ---
@@ -19,8 +18,16 @@ Esta página centraliza os links para tutoriais de hardware, guias de comunicaç
 
 ### Arquitetura e Documentação Interna
 
-* **[Documentação: MQTT Service e Converter](https://chatgpt.com/canvas/shared/67f580f7abb881918e5114cf8dfa238f)**
+* **[Documentação: MQTT Service e Converter](https.chatgpt.com/canvas/shared/67f580f7abb881918e5114cf8dfa238f)**
     * Documento interno que detalha a arquitetura do nosso serviço de backend responsável por receber os dados via MQTT e decodificar os payloads dos sensores.
 
-* **[Documentação: Estrutura de Pastas do Projeto](https://chatgpt.com/canvas/shared/67f6ad5b97f08191bf0ea0eae47409ec)**
+* **[Documentação: Estrutura de Pastas do Projeto](https.chatgpt.com/canvas/shared/67f6ad5b97f08191bf0ea0eae47409ec)**
     * Definição da organização de pastas e arquivos para o firmware, backend e frontend, garantindo a consistência e organização do código.
+
+### Gerenciadores de Placas para Arduino IDE
+
+* **https://www.espressif.com/en/products/socs/esp32(https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json)**
+    * URL oficial da Espressif para adicionar o suporte às placas ESP32 na Arduino IDE.
+
+* **https://heltec.org/wifi_kit_install/(https://resource.heltec.cn/download/package_heltec_esp32_index.json)**
+    * URL da Heltec para adicionar o suporte às suas placas ESP32, incluindo as que possuem LoRa e display OLED integrados.
