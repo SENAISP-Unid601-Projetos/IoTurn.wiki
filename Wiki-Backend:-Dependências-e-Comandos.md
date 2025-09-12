@@ -76,3 +76,9 @@ Criar e aplicar uma nova migration:
 npx prisma migrate dev --name init
 
 Use nomes descritivos para as migrations (ex: add-user-table).
+
+Comando para rodar MicroServico Python: 
+No caso de Linux usar a maquina ambiente venv, dentro de /Documentos/IoTurn/BACK-AND/MICROSERVICE: 
+source venv/bin/activate
+
+(venv) jonperez@Inspiron-3501:~/Documentos/IoTurn/BACK-AND/MICROSERVICE/app$ uvicorn main:app --reload
