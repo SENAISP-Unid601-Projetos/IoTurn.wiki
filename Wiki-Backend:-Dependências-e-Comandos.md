@@ -10,26 +10,8 @@ Isso torna o sistema autoadaptável, aprendendo com acertos e incertezas para ot
 Cadastro Inicial dos "Braços" (Hiperparâmetros)
 Execute o seguinte comando SQL no seu banco de dados para cadastrar os "braços" iniciais.
 
-INSERT INTO hyperParameterArm (
-    id, modelName, version, temperature, topP, topK, maxOutputTokens, responseMimeType,
-    successes, failures, createdAt, updatedAt
-) VALUES
-(
-    '8a438c71-9191-40c7-8bbb-640927fc6607', 'Gemini', '1.0', 0.7, 0.9, 50, 1024, 'text/plain',
-    3, 0, '2025-06-02 17:45:04', '2025-06-02 17:58:05'
-),
-(
-    'a7f9e931-bf38-4a1c-bbe2-533cc8793f2a', 'Gemini', '1.1', 0.5, 0.85, 40, 512, 'application/json',
-    10, 2, '2025-06-01 15:22:10', '2025-06-02 10:11:35'
-),
-(
-    'c9e8f8e4-3f97-4ee9-8d0d-7fa43bc2bb29', 'Gemini', '2.1-beta', 0.65, 0.8, 55, 1024, 'text/plain',
-    7, 3, '2025-06-02 08:00:00', '2025-06-02 12:00:00'
-),
-(
-    'b4d5e53a-2e5a-423d-9271-7c9d0a872f3b', 'Gemini', '2.2', 0.8, 0.9, 45, 1500, 'application/json',
-    5, 1, '2025-06-01 11:30:00', '2025-06-01 18:45:00'
-);
+INSERT INTO hyper_parameter_arm ( id, modelName, version, temperature, topP, topK, maxOutputTokens, responseMimeType, successes, failures, createdAt, updatedAt ) VALUES ( '8a438c71-9191-40c7-8bbb-640927fc6607', 'Gemini', '1.0', 0.7, 0.9, 50, 1024, 'text/plain', 3, 0, '2025-06-02 17:45:04', '2025-06-02 17:58:05' ), ( 'a7f9e931-bf38-4a1c-bbe2-533cc8793f2a', 'Gemini', '1.1', 0.5, 0.85, 40, 512, 'application/json', 10, 2, '2025-06-01 15:22:10', '2025-06-02 10:11:35' ), ( 'c9e8f8e4-3f97-4ee9-8d0d-7fa43bc2bb29', 'Gemini', '2.1-beta', 0.65, 0.8, 55, 1024, 'text/plain', 7, 3, '2025-06-02 08:00:00', '2025-06-02 12:00:00' ), ( 'b4d5e53a-2e5a-423d-9271-7c9d0a872f3b', 'Gemini', '2.2', 0.8, 0.9, 45, 1500, 'application/json', 5, 1, '2025-06-01 11:30:00', '2025-06-01 18:45:00' );
+
 
 Verificação dos Dados
 Para verificar se os dados foram inseridos corretamente, use os seguintes comandos:
