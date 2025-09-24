@@ -1,7 +1,4 @@
 
-
-# Wiki: Guia Passo a Passo para Iniciar no Kubernetes com MicroK8s
-
 Bem-vindo a este guia completo para implantar sua primeira aplicação em um cluster Kubernetes\! Utilizaremos o **MicroK8s**, uma versão leve, eficiente e certificada do Kubernetes, ideal para desenvolvimento local, prototipagem, e até mesmo para dispositivos de IoT.
 
 Este tutorial irá guiá-lo desde a preparação do sistema até a implantação e verificação de um serviço de exemplo.
