@@ -18,7 +18,8 @@ Biblioteca de Components:
 * Baixar: npm install -g json-server
 * Rodar: json-server --watch db.json --port 3001
 
-
+5. Design Base:
+[site](https://v0.app/chat/remix-of-io-t-monitoring-platform-SqhsIemWBdu?b=b_j92DRDxGFbH&path=)
 
 
 
