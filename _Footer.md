@@ -14,9 +14,9 @@ Biblioteca de Components:
 - https://ui.shadcn.com/docs/components/radio-group
 
 
-Enviar URL pelo terminal: 
-Baixar: npm install -g json-server
-Rodar: json-server --watch db.json --port 3001
+4. Enviar URL pelo terminal: 
+* Baixar: npm install -g json-server
+* Rodar: json-server --watch db.json --port 3001
 
 
 
