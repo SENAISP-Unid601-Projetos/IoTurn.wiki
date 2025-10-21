@@ -19,7 +19,7 @@ Biblioteca de Components:
 * Rodar: json-server --watch db.json --port 3001
 
 5. Design Base:
-- https://v0.app/chat/remix-of-io-t-monitoring-platform-SqhsIemWBdu?b=b_j92DRDxGFbH&path=
+- https://v0.app/chat/remix-of-io-t-monitoring-platform-BAYICTJJZwU
 
 
 
