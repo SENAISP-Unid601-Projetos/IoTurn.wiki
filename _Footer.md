@@ -16,7 +16,8 @@ Biblioteca de Components:
 
 4. Enviar URL pelo terminal: 
 * Baixar: npm install -g json-server
-* Rodar: json-server --watch db.json --port 3001
+* Rodar: json-server --watch db.json --port 3000
+
 
 5. Design Base:
 - https://v0.app/chat/remix-of-io-t-monitoring-platform-BAYICTJJZwU
