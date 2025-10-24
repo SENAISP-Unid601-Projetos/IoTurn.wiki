@@ -21,6 +21,7 @@ Biblioteca de Components:
 
 5. Design Base:
 - https://v0.app/chat/remix-of-io-t-monitoring-platform-QSPngB19g65#qGxuluA4nekFzY3FrE9ogvrgrF4OxqAF
+- Desing antigo: https://v0.app/chat/remix-of-io-t-monitoring-platform-BAYICTJJZwU
 
 
 
