@@ -23,5 +23,11 @@ Biblioteca de Components:
 - https://v0.app/chat/remix-of-io-t-monitoring-platform-QSPngB19g65#qGxuluA4nekFzY3FrE9ogvrgrF4OxqAF
 - Desing antigo: https://v0.app/chat/remix-of-io-t-monitoring-platform-BAYICTJJZwU
 
+6. Para fazer login usar:
+- Login: admin@gmail.com
+- Senha: admin123
+
+Alterar o id para 10 em aplicattion
+
 
 
