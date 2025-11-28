@@ -24,10 +24,8 @@ Biblioteca de Components:
 - Desing antigo: https://v0.app/chat/remix-of-io-t-monitoring-platform-BAYICTJJZwU
 
 6. Para fazer login usar:
-- Login: admin@gmail.com
-- Senha: admin123
-
-Alterar o id para 10 em aplicattion
+- Login: joaopedro.tds24@gmail.com
+- Senha: 12345678
 
 
 
