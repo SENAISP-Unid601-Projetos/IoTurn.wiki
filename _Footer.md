@@ -25,7 +25,7 @@ Biblioteca de Components:
 
 6. Para fazer login usar:
 - Login: joaopedro.tds24@gmail.com
-- Senha: 12345678
+- Senha: admin123
 
 
 
